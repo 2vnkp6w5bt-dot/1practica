@@ -9,6 +9,10 @@ public class Student {
         this.age = age;
     }
 
+    public int getAge() {
+        return age;
+    }
+
     @Override
     public String toString() {
         return "Студент: " + name + ", Возраст: " + age;
